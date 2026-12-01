@@ -6,7 +6,7 @@ class Menu:
 
     def jalankan(self):
         while True:
-            print("=== DATA MAHASISWA ===")
+            print("=== APLIKASI MAHASISWA ===")
             print("1. Tambah Mahasiswa")
             print("2. Cari Mahasiswa")
             print("3. Hapus Mahasiswa")
